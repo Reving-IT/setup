@@ -1,6 +1,6 @@
 # RevIng Starter: enthaelt nichts Internes, fragt nach dem Passwort und laedt dann die eigentliche Datei.
 # Hier den passwortgeschuetzten Nextcloud-Link zu setup.ps1 eintragen:
-$link = 'https://cloud.reving.de/s/HIER-EINTRAGEN'
+$link = 'https://cloud.reving.de/s/MPPax6DE6dGb8dd'
 
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
